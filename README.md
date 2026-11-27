@@ -1,6 +1,6 @@
 # Space Invaders
 
-A browser-based arcade shooter built with **Construct 2**. The project started as a small challenge: seeing how much of a playable game I could create in a single day. The initial development took approximately three to four hours.
+A browser-based arcade shooter developed in **2021** as a study project to practice game creation with **Construct 2**. It also started as a personal challenge to see how much of a playable game I could build in a single day. The development took approximately three to four hours; I did not use a timer.
 
 <p align="center">
   <a href="https://space-invaders-construct2.netlify.app/"><strong>▶ Play Space Invaders</strong></a>
@@ -17,7 +17,7 @@ A browser-based arcade shooter built with **Construct 2**. The project started a
 
 Space Invaders is a classic-style space shooter in which the player controls a spaceship, faces waves of alien enemies, and tries to survive while scoring points.
 
-This project was created as a short development experiment using Construct 2. It was exported as an HTML5 game and published online, making it playable directly in a web browser.
+Created for learning and experimentation, this project provided practical experience with Construct 2, including assembling game elements, configuring gameplay behavior, and exporting a browser-playable HTML5 game. It was published online so the result could be accessed directly through a web browser.
 
 ## Built With
 
